@@ -3,7 +3,7 @@ Welcome to the moq wiki!
 
 ## fuga
 
-[] aa
+[x]aa
 
 
 ```typescript
