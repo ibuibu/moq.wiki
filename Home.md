@@ -3,6 +3,8 @@ Welcome to the moq wiki!
 
 ## fuga
 
+[]aa
+
 
 ```typescript
 const a = 'b';
